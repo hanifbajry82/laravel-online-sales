@@ -1,0 +1,12 @@
+$kind: http-request
+name: New Request
+url: "{{base_url}}/auth/me"
+method: GET
+body:
+  type: json
+  content: ""
+auth:
+  type: bearer
+  credentials:
+    token: 2|jKCIYXYvqAxsSXY7tVvrmWgIY57tgPS5ziYgwcFEc2155d24
+order: 2000

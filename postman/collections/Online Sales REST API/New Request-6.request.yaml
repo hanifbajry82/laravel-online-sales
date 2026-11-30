@@ -1,0 +1,19 @@
+$kind: http-request
+name: New Request
+url: "{{base_url}}/admin/orders/{{order_id}}/status"
+method: PATCH
+headers:
+  Accept: application/json
+  Content-Type: application/json
+body:
+  type: json
+  content: "{\r
+
+    \    \"status\": \"completed\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{admin_token }}"
+order: 7000

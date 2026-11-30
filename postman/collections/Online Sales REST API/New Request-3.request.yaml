@@ -1,0 +1,21 @@
+$kind: http-request
+name: New Request
+url: "{{base_url}}/auth/login"
+method: POST
+headers:
+  Accept: application/json
+  Content-Type: application/json
+body:
+  type: json
+  content: "{\r
+
+    \    \"email\": \"admin@example.com\",\r
+
+    \    \"password\": \"Admin12345!\",\r
+
+    \    \"device_name\": \"Postman Admin\"\r
+
+    }"
+auth:
+  type: noauth
+order: 4000

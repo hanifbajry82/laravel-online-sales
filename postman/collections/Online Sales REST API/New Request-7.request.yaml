@@ -1,0 +1,37 @@
+$kind: http-request
+name: New Request
+url: "{{base_url}}/checkout"
+method: POST
+headers:
+  Accept: application/json
+  Content-Type: application/json
+body:
+  type: json
+  content: "{\r
+
+    \    \"recipient_name\": \"Hanif Test 2\",\r
+
+    \    \"phone\": \"081234567890\",\r
+
+    \    \"address\": \"Jalan Prabowo Subianto\",\r
+
+    \    \"shipping_service_id\": 1,\r
+
+    \    \"items\": [\r
+
+    \        {\r
+
+    \            \"product_id\": 1,\r
+
+    \            \"quantity\": 1\r
+
+    \        }\r
+
+    \    ]\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{customer_token}}"
+order: 10000
