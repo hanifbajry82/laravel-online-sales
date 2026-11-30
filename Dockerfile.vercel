@@ -23,6 +23,7 @@ WORKDIR /app
 
 COPY --from=vendor /app /app
 COPY Caddyfile /etc/caddy/Caddyfile
+RUN ls -laR /app/resources/views
 
 RUN mkdir -p \
   storage/framework/cache \
