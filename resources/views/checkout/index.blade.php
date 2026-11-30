@@ -10,8 +10,6 @@
             <form method="POST" action="{{ route('checkout.store') }}">
                 @csrf
 
-                <input type="hidden" name="checkout_token" value="{{ $checkoutToken }}">
-
                 <label>
                     Nama Penerima
                     <input
