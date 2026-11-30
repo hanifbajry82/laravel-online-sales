@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{base_url}}/shipping-services"
+method: GET
+order: 13000
