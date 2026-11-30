@@ -1,0 +1,18 @@
+$kind: http-request
+url: "{{base_url}}/auth/login"
+method: POST
+headers:
+  Accept: application/json
+  Content-Type: application/json
+body:
+  type: json
+  content: "{\r
+
+    \    \"email\": \"hanif.coba@example.com\",\r
+
+    \    \"password\": \"password123\",\r
+
+    \    \"device_name\": \"Postman\"\r
+
+    }"
+order: 20000
